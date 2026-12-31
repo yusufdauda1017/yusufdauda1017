@@ -27,4 +27,4 @@ Frontend and full-stack engineering opportunities where I can contribute to usab
 
 The projects above are development work and prototypes. See each repository for its current status, implementation details and limitations.
 
-Find me on [GitHub](https://github.com/yusufdauda1017).
+Find me on [GitHub](https://github.com/yusufdauda1017) and [LinkedIn](https://www.linkedin.com/in/yusufyakubudauda).
