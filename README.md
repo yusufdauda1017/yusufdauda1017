@@ -6,9 +6,9 @@ I am a Computer Science graduate and frontend/full-stack developer based in Nige
 
 | Project | What it demonstrates |
 |---|---|
-| [FirstMarket](https://github.com/yusufdauda1017/FirstMarket/tree/develop) | React/TypeScript interfaces, Laravel modules, marketplace checkout, Paystack integration and test source · [Project website](https://firstmaket.com/) |
-| [SRMS](https://www.srmsnet.com/) | React, Node.js, Express, PostgreSQL, Supabase, Redis and tenant-aware school records management |
-| [IlmiSpark](https://github.com/yusufdauda1017/IlmiSpark) | Vanilla JavaScript, IndexedDB and browser-based assessment workflows · [Project website](https://ilmispark.netlify.app/) |
+| [FirstMarket](https://github.com/yusufdauda1017/FirstMarket/tree/develop) | React/TypeScript interfaces, Laravel modules, marketplace checkout, Paystack integration and test source · [Project website](https://firstmaket.com/) (hosting temporarily unavailable at last check) |
+| [SRMS](https://www.srmsnet.com/) | React, Node.js, Express, PostgreSQL, Supabase, Redis and tenant-aware school records management (site reached; application did not finish loading at last check) |
+| [IlmiSpark](https://github.com/yusufdauda1017/IlmiSpark) | Vanilla JavaScript, IndexedDB and browser-based assessment workflows · [Live demo](https://ilmispark.netlify.app/) (homepage verified) |
 
 ## Technologies
 
@@ -24,6 +24,6 @@ I am a Computer Science graduate and frontend/full-stack developer based in Nige
 
 Frontend and full-stack engineering opportunities where I can contribute to usable, maintainable applications, collaborate with a team and continue developing strong engineering practices.
 
-Project website links are owner-provided; current availability and deployment correspondence have not been independently verified. See the linked project websites and public repositories for the current status, implementation details and limitations.
+Website availability checked 1 January 2027; full workflow and deployment correspondence have not been independently verified. See the linked project websites and public repositories for the current status, implementation details and limitations.
 
 Find me on [GitHub](https://github.com/yusufdauda1017) and [LinkedIn](https://www.linkedin.com/in/yusufyakubudauda).
